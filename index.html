@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Binder of @bunnyguy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2? family=Caveat:wght@500;700&family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<main class="desk">
+    <div class="binder" id="binder">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f7fa"/><stop offset=".45" stop-color="#9aa5b1"/><stop offset=".55" stop-color="#6f7a86"/><stop offset="1" stop-color="#bfe5eb"/></linearGradient></defs></svg>
+        <div class="rings" aria-hidden="true"></div>
+        <div class="spine"></div>
+        <button class="ring" tabindex="-1" style="top:17%"><svg viewBox="0 0 70 40" aria-hidden="true"><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="#4d5762" stroke-width="6.5"/><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="url(#metal)" stroke-width="4.5"/><path d="M8 7.6H44" stroke="#fff" stroke-opacity=".7" stroke-width="1" fill="none"/></svg></button><button class="ring" tabindex="-1" style="top:50%"><svg viewBox="0 0 70 40" aria-hidden="true"><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="#4d5762" stroke-width="6.5"/><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="url(#metal)" stroke-width="4.5"/><path d="M8 7.6H44" stroke="#fff" stroke-opacity=".7" stroke-width="1" fill="none"/></svg></button><button class="ring" tabindex="-1" style="top:83%"><svg viewBox="0 0 70 40" aria-hidden="true"><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="#4d5762" stroke-width="6.5"/><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="url(#metal)" stroke-width="4.5"/><path d="M8 7.6H44" stroke="#fff" stroke-opacity=".7" stroke-width="1" fill="none"/></svg></button>
+    </div>
+
+    <nav class="tabs" aria-label="Binder Sections">
+        <button class="tab t-cover active" data-page="cover">Cover</button>
+        <button class="tab t-hall" data-page="hall">Hall of Fame</button>
+        <button class="tab t-quotes" data-page="quotes">Out of Context</button>
+        <button class="tab t-stats" data-page="stats">Stats & amp; Lore</button>
+        <button class="tab t-card" data-page="card">Merry Christmas</button>
+    </nav>
+
+    <section class="page cover active" id="cover">
+
+        <div class="sticker ph s1" data-src="sticker/vedant_kakde_cool_dino1.png"><span>Hack Club<br>logo</span></div>
+        <div class="sticker ph s2" data-src="sticker/dinosaur_sealing_letters_with_wax (1).png"><span>Orpheus<br>pic</picture></span></div>
+        <div class="sticker ph s3" data-src="sticker/orpheus-ms (1).png"><span>candy cane<br>pic</span></div>
+        <div class="sticker s4">shipped!</div>
+        <div class="label">
+            <span class="label-small">property of</span>
+            <h1>@bunnyguy</h1>
+            <span class="label-small">2026   vol. 1   read for funsies :3</span>
+        </div>
+        <p class="hint">flip the tabs on the right -></p>
+    </section>
+
+    <section class="page paper" id="hall">
+        <h2 class="title">Hall of Fame</h2>
+        <p class="margin-note">things worth taping cuz why not...</p>
+        <div class="polaroids">
+
+            <figure class="polaroid" style="--r:-4deg"><div class="photo ph c1" data-src="photos/1.png"><span>📷<br>photo #1</span></div><figcaption> somethingplaceholdersomething </figcaption></figure>
+            <figure class="polaroid" style="--r:3deg"><div class="photo ph c2" data-src="photos/2.png"><span>📷<br>photo #2</span></div><figcaption> somethingsmethingplaceyholdad </figcaption></figure>
+            <figure class="polaroid" style="--r:-2deg"><div class="photo ph c3" data-src="photos/3.png"><span>📷<br>photo #3</span></div><figcaption> somethingcoolherecuzyeaidkman </figcaption></figure>
+        </div>
+        <div class="note yellow" style="left:62%;top:8%">draw a mustache or smthing idk</div>
+    </section>
+
+    <!--out of context idk man-->
+    <section class="page paper" id="quotes">
+        <h2 class="title">Out of Context</h2>
+        <p class="margin-note">receipts, but for the things said</p>
+        <div class="receipts">
+            <article class="receipt" style="--r:-2deg">
+                <b>Hack Club Slack</b>
+                <hr>
+                <p>"Coolquote here from nick"</p>
+                <hr>
+                <span> December 31st #loungue or smnthing</span>
+            </article>
+            <article class="receipt" style="--r:2deg">
+                <b>Hack Club Slack</b>
+                <hr>
+                <p>"Anotha cool quote from nick"</p>
+                <hr>
+                <span> date herea </span>
+            </article>
+            <article class="receipt" style="--r:2deg">
+                <b>Hack Club Slack</b>
+                <hr>
+                <p>"Skibidi quote"</p>
+                <hr>
+                <span> anotha datey here :3 </span>
+            </article>
+        </div>
+    </section>
+
+    <!--stats n lore idek man-->
+    <section class="page paper" id="stats">
+        <h2 class="title">Report Card</h2>
+        <p class="margin-note">made by @dakidosasu, appealed by nobody</p>
+        <table class="report">
+            <tr><td>Reviewing Speed</td><td class="grade g-a">A+</td></tr>
+            <tr><td> placeholder </td><td class="grade g-a">S++</td></tr>
+            <tr><td> placeholder </td><td class="grade g-a"> idk </td></tr>
+            <tr><td> placeholder </td><td class="grade g-a"> idk </td></tr>
+            <tr><td> placeholder </td><td class="grade g-a"> idk </td></tr>
+        </table>
+        <p class="teacher"> comment: "placeholder quote from me :3" </p>
+        <div class="note blue" style="left:6%;bottom:6%">lore: smthingabout Nick </div>
+    </section>
+
+    <!--Chrismas card ig-->
+    <section class="page paper" id="card">
+        <div class="pocket-card" id="xmasCard">
+            <div class="card-front">
+                <span>🎄</span>
+                <p class="marker">open me</p>
+            </div>
+            <div class="card inside">
+                <h2 class="title">Merry Christmas, Nick!</h2>
+                <p class="letter"> Thanks for reviewing our projects really fast, thanks for your drawings and stickers, and thanks for your cool Voyage YSWS program, one of the best programs out there. Now go touch snow pls.<br>- Nguyen Ngo &amp; the org</p>
+
+                <div class="clip-wrap"><div class="clip-ph">📼<br>vieo clip here boyo<br><small>better make it good boii</small></div><video class="clip" src="clip.mp4" controls paysinline preload="metadata"></video></div>
+                <button class="big-btn" id="confettiBtn">Click me for funsies!</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="stamp-layer" id="stampLayer" aria-hidden="true"></div>
+    
+    <aside class="toolbox">
+        <button class="tool" id="newNote">+ sticky note</button>
+        <button class="tool" id="stampApproved" data-text="Approved"> stamp: APPROVED</button>  
+        <button class="tool" id="stampShipped" data-text="Shipped"> stamp: SHIPPED</button>
+        <button class="tool ghost" id="stampOff" hidden>stop stamping</button>
+        <button class="tool ghost" id="muteBtn" aria-pressed="false">sound: on</button>
+    </aside>
+</main>
+</body>
+</html>
