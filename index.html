@@ -6,8 +6,9 @@
 <title>The Binder of @bunnyguy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2? family=Caveat:wght@500;700&family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stickers/style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
 <canvas id="confetti" aria-hidden="true"></canvas>
@@ -15,27 +16,26 @@
 <main class="desk">
     <div class="binder" id="binder">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f7fa"/><stop offset=".45" stop-color="#9aa5b1"/><stop offset=".55" stop-color="#6f7a86"/><stop offset="1" stop-color="#bfe5eb"/></linearGradient></defs></svg>
-        <div class="rings" aria-hidden="true"></div>
+        <div class="rings"></div>
         <div class="spine"></div>
-        <button class="ring" tabindex="-1" style="top:17%"><svg viewBox="0 0 70 40" aria-hidden="true"><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="#4d5762" stroke-width="6.5"/><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="url(#metal)" stroke-width="4.5"/><path d="M8 7.6H44" stroke="#fff" stroke-opacity=".7" stroke-width="1" fill="none"/></svg></button><button class="ring" tabindex="-1" style="top:50%"><svg viewBox="0 0 70 40" aria-hidden="true"><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="#4d5762" stroke-width="6.5"/><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="url(#metal)" stroke-width="4.5"/><path d="M8 7.6H44" stroke="#fff" stroke-opacity=".7" stroke-width="1" fill="none"/></svg></button><button class="ring" tabindex="-1" style="top:83%"><svg viewBox="0 0 70 40" aria-hidden="true"><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="#4d5762" stroke-width="6.5"/><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="url(#metal)" stroke-width="4.5"/><path d="M8 7.6H44" stroke="#fff" stroke-opacity=".7" stroke-width="1" fill="none"/></svg></button>
-    </div>
+        <button class="ring" type="button" aria-label="Flip to the next page" style="top:17%"><svg viewBox="0 0 70 40" aria-hidden="true"><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="#4d5762" stroke-width="6.5"/><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="url(#metal)" stroke-width="4.5"/><path d="M8 7.6H44" stroke="#fff" stroke-opacity=".7" stroke-width="1" fill="none"/></svg></button><button class="ring" type="button" aria-label="Flip to the next page" style="top:50%"><svg viewBox="0 0 70 40" aria-hidden="true"><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="#4d5762" stroke-width="6.5"/><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="url(#metal)" stroke-width="4.5"/><path d="M8 7.6H44" stroke="#fff" stroke-opacity=".7" stroke-width="1" fill="none"/></svg></button><button class="ring" type="button" aria-label="Flip to the next page" style="top:83%"><svg viewBox="0 0 70 40" aria-hidden="true"><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="#4d5762" stroke-width="6.5"/><path d="M6 9H44A11 11 0 0 1 44 31H6" fill="none" stroke="url(#metal)" stroke-width="4.5"/><path d="M8 7.6H44" stroke="#fff" stroke-opacity=".7" stroke-width="1" fill="none"/></svg></button>
 
-    <nav class="tabs" aria-label="Binder Sections">
-        <button class="tab t-cover active" data-page="cover">Cover</button>
-        <button class="tab t-hall" data-page="hall">Hall of Fame</button>
-        <button class="tab t-quotes" data-page="quotes">Out of Context</button>
-        <button class="tab t-stats" data-page="stats">Stats & amp; Lore</button>
-        <button class="tab t-card" data-page="card">Merry Christmas</button>
-    </nav>
+        <nav class="tabs" aria-label="Binder Sections">
+            <button class="tab t-cover active" data-page="cover" aria-current="page">Cover</button>
+            <button class="tab t-hall" data-page="hall">Hall of Fame</button>
+            <button class="tab t-quotes" data-page="quotes">Out of Context</button>
+            <button class="tab t-stats" data-page="stats">Stats &amp; Lore</button>
+            <button class="tab t-card" data-page="card">Merry Christmas</button>
+        </nav>
 
     <section class="page cover active" id="cover">
 
-        <div class="sticker ph s1" data-src="sticker/vedant_kakde_cool_dino1.png"><span>Hack Club<br>logo</span></div>
-        <div class="sticker ph s2" data-src="sticker/dinosaur_sealing_letters_with_wax (1).png"><span>Orpheus<br>pic</picture></span></div>
-        <div class="sticker ph s3" data-src="sticker/orpheus-ms (1).png"><span>candy cane<br>pic</span></div>
+        <div class="sticker ph s1" data-src="stickers/vedant_kakde_cool_dino1.png"><span>Hack Club<br>logo</span></div>
+        <div class="sticker ph s2" data-src="stickers/dinosaur_sealing_letters_with_wax (1).png"><span>Orpheus<br>pic</span></div>
+        <div class="sticker ph s3" data-src="stickers/orpheus-ms (1).png"><span>candy cane<br>pic</span></div>
         <div class="sticker s4">shipped!</div>
         <div class="label">
-            <span class="label-small">property of</span>
+            <span class="label-small">for the very cool</span>
             <h1>@bunnyguy</h1>
             <span class="label-small">2026   vol. 1   read for funsies :3</span>
         </div>
@@ -46,10 +46,26 @@
         <h2 class="title">Hall of Fame</h2>
         <p class="margin-note">things worth taping cuz why not...</p>
         <div class="polaroids">
-
-            <figure class="polaroid" style="--r:-4deg"><div class="photo ph c1" data-src="photos/1.png"><span>📷<br>photo #1</span></div><figcaption> somethingplaceholdersomething </figcaption></figure>
-            <figure class="polaroid" style="--r:3deg"><div class="photo ph c2" data-src="photos/2.png"><span>📷<br>photo #2</span></div><figcaption> somethingsmethingplaceyholdad </figcaption></figure>
-            <figure class="polaroid" style="--r:-2deg"><div class="photo ph c3" data-src="photos/3.png"><span>📷<br>photo #3</span></div><figcaption> somethingcoolherecuzyeaidkman </figcaption></figure>
+            <figure class="polaroid" style="--r:-4deg">
+                <div class="photo ph c1" data-src="photos/1.png"><span>📷<br>Photo 1</span></div>
+                <figcaption>Favorite moment</figcaption>
+            </figure>
+            <figure class="polaroid" style="--r:3deg">
+                <div class="photo ph c2" data-src="photos/2.png"><span>📷<br>Photo 2</span></div>
+                <figcaption>Another good memory</figcaption>
+            </figure>
+            <figure class="polaroid" style="--r:-2deg">
+                <div class="photo ph c3" data-src="photos/3.png"><span>📷<br>Photo 3</span></div>
+                <figcaption>Hall of fame entry</figcaption>
+            </figure>
+            <figure class="polaroid" style="--r:4deg">
+                <div class="photo ph c4" data-src="photos/4.png"><span>📷<br>Photo 4</span></div>
+                <figcaption>Certified awesome</figcaption>
+            </figure>
+            <figure class="polaroid" style="--r:-3deg">
+                <div class="photo ph c5" data-src="photos/5.png"><span>📸<br>Photo 5</span></div>
+                <figcaption>One more for the binder</figcaption>
+            </figure>
         </div>
         <div class="note yellow" style="left:62%;top:8%">draw a mustache or smthing idk</div>
     </section>
@@ -105,18 +121,19 @@
                 <span>🎄</span>
                 <p class="marker">open me</p>
             </div>
-            <div class="card inside">
+            <div class="card-inside">
                 <h2 class="title">Merry Christmas, Nick!</h2>
                 <p class="letter"> Thanks for reviewing our projects really fast, thanks for your drawings and stickers, and thanks for your cool Voyage YSWS program, one of the best programs out there. Now go touch snow pls.<br>- Nguyen Ngo &amp; the org</p>
 
-                <div class="clip-wrap"><div class="clip-ph">📼<br>vieo clip here boyo<br><small>better make it good boii</small></div><video class="clip" src="clip.mp4" controls paysinline preload="metadata"></video></div>
+                <div class="clip-wrap"><div class="clip-ph">📼<br>video clip here<br><small>add your clip here</small></div><video class="clip" src="clip.mp4" controls playsinline preload="metadata"></video></div>
                 <button class="big-btn" id="confettiBtn">Click me for funsies!</button>
             </div>
         </div>
     </section>
 
     <div class="stamp-layer" id="stampLayer" aria-hidden="true"></div>
-    
+    </div>
+
     <aside class="toolbox">
         <button class="tool" id="newNote">+ sticky note</button>
         <button class="tool" id="stampApproved" data-text="Approved"> stamp: APPROVED</button>  

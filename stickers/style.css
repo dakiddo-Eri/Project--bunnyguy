@@ -34,7 +34,7 @@ body{
 .ring:active{transform:translateX(-10px) scaleX(.9)}
 
 /* tabs */
-.tabs{position:absolute;right:-1px;top:34px;display:flex;flex-direction:column;gap:6px;transform:translateX(100%);z-index:4}
+.tabs{position:absolute;right:-1px;top:34px;display:flex;flex-direction:column;gap:6px;transform:translateX(100%);z-index:12}
 .tab{
   font:inherit;font-family:'Permanent Marker',cursive;font-size:14px;color:#fff;
   border:0;border-radius:0 10px 10px 0;padding:12px 12px 12px 10px;cursor:pointer;text-align:left;min-width:110px;
@@ -93,6 +93,7 @@ body{
 .photo{height:140px;display:grid;place-items:center;font-size:18px;color:#fff;text-align:center}
 .photo img{width:100%;height:100%;object-fit:cover}
 .c1{background:var(--blue)} .c2{background:var(--purple)} .c3{background:var(--green);color:var(--ink)}
+.c4{background:var(--orange)} .c5{background:var(--red)}
 figcaption{font-size:20px;text-align:center;margin-top:8px;line-height:1}
 
 /* sticky notes */
@@ -209,9 +210,9 @@ figcaption{font-size:20px;text-align:center;margin-top:8px;line-height:1}
 .sticker.ph{border-radius:12px}
 .sticker[data-src]:not(.ph){background:none;border:0;padding:0;box-shadow:none}
 .sticker img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(2px 3px 3px rgba(0,0,0,.4))}
-.s1{width:120px;height:68px;padding:0;font-size:15px}
-.s2{width:100px;height:100px;font-size:15px;line-height:1.2}
-.s3{width:84px;height:84px;font-size:14px}
+.s1{width:clamp(82px,12vw,120px);height:clamp(50px,9vw,68px);padding:0;font-size:clamp(12px,1.8vw,15px)}
+.s2{width:clamp(72px,11vw,100px);height:clamp(72px,11vw,100px);font-size:clamp(12px,1.8vw,15px);line-height:1.2}
+.s3{width:clamp(62px,9vw,84px);height:clamp(62px,9vw,84px);font-size:clamp(11px,1.6vw,14px)}
 
 .clip-wrap{position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#e9edf2}
 .clip-ph{position:absolute;inset:0;display:grid;place-content:center;text-align:center;border:3px dashed #8a99ab;border-radius:6px;font-family:'Permanent Marker',cursive;font-size:16px;color:#51627a;background:repeating-linear-gradient(45deg,#e9edf2 0 10px,#dde3ea 10px 20px)}
@@ -232,6 +233,40 @@ figcaption{font-size:20px;text-align:center;margin-top:8px;line-height:1}
   .rings{width:60px}
   .spine{left:2px;width:22px}
   .ring{left:4px;width:50px;height:29px}
+  .tabs{
+    position:absolute;
+    left:34px;
+    right:auto;
+    top:auto;
+    bottom:-44px;
+    width:calc(100% - 34px);
+    transform:none;
+    flex-direction:row;
+    justify-content:flex-start;
+    gap:3px;
+    overflow-x:auto;
+  }
+  .tab{
+    flex:1 1 auto;
+    min-width:62px;
+    max-width:110px;
+    padding:8px 5px;
+    font-size:clamp(9px,2.4vw,11px);
+    border-radius:0 0 8px 8px;
+  }
+  .tab.active{transform:translateY(-4px);padding-right:5px}
+  .s1{width:clamp(68px,20vw,92px);height:clamp(42px,12vw,58px)}
+  .s2{width:clamp(58px,18vw,78px);height:clamp(58px,18vw,78px)}
+  .s3{width:clamp(52px,16vw,68px);height:clamp(52px,16vw,68px)}
+  .s4{font-size:clamp(14px,4vw,18px)}
+  .label{width:min(74%,340px);padding:12px 10px}
+  .label h1{font-size:clamp(34px,11vw,52px)}
+  .label-small{font-size:clamp(14px,4vw,18px)}
+  .polaroid{width:min(170px,42%)}
+  .receipt{width:min(210px,100%)}
+  .report td{font-size:clamp(16px,4.5vw,22px);padding:7px 8px}
+  .grade{width:86px;font-size:clamp(18px,5vw,24px)!important}
+  .toolbox{padding:0 10px}
   .paper{
     background:
       radial-gradient(circle var(--hr) at var(--hx) 17%,#12254a 0 calc(var(--hr) - 2px),rgba(0,0,0,.4) calc(var(--hr) - 1px),transparent var(--hr)),
