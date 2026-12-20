@@ -5,7 +5,7 @@ Thank you @bunnyguy for yo cool stickers!
 
 ## Try it
 
-not here yet
+https://dakiddo-eri.github.io/Project--bunnyguy/
 
 ## Features
 - Cool binder with flippy tabs
