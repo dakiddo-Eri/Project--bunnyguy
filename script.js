@@ -200,6 +200,4 @@
         im.onload = () => { el.classList.remove('ph'); el.replaceChildren(im); };
         im.src = el.dataset.src;
     });
-    const clip = $('.clip');
-    clip?.addEventListener('error', () => { clip.hidden = true; });
 })();
