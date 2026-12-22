@@ -23,7 +23,29 @@ AI was used for `pages.yml` and `style.css` and debugging for all files. CSS is 
 ![alt text](<Screenshot 2026-12-21 080632.png>)
 
 # Credits time!!!
-@IAEth3r60
+@iAEth3r60
+
 @Tanvir
+
 @Noben_Nobi
+
+Sidharth
+
+@Zaffec
+
 **@bunnyguy**
+
+Shiva Kaushal
+
+@cypher07
+
+@marygoat
+
+@charancodes
+
+@TheAbsoluteMin
+
+@K
+
+@duxy
+
