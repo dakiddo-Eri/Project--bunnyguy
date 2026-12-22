@@ -48,7 +48,6 @@
             if (active) t.setAttribute('aria-current', 'page');
             else t.removeAttribute('aria-current');
         });
-        $$('.stamp').forEach(s => { s.hidden = s.dataset.page !== id; });
         rustle()
     }
     $$('.tab').forEach(t => t.addEventListener('click', () => show(t.dataset.page)));
@@ -126,19 +125,22 @@
     $$('[data-text]').forEach(b => b.addEventListener('click', () => setStamp(b.dataset.text)));
     off?.addEventListener('click', () => setStamp(null));
     document.addEventListener('keydown', e => { if (e.key === 'Escape') setStamp(null); });
-    $('#stampLayer')?.addEventListener('pointerdown', e => {
+    binder.addEventListener('pointerdown', e => {
         if (!stampText) return;
-        const r = binder.getBoundingClientRect();
+        const page = e.target.closest('.page.active');
+        if (!page) return;
+        e.preventDefault();
+        e.stopPropagation();
+        const r = page.getBoundingClientRect();
         const s = document.createElement('div');
         s.className = 'stamp';
-        s.dataset.page = $('.page.active').id;
         s.textContent = stampText;
-        s.style.left = e.clientX - r.left + 'px';
-        s.style.top = e.clientY - r.top + 'px';
+        s.style.left = e.clientX - r.left + page.scrollLeft + 'px';
+        s.style.top = e.clientY - r.top + page.scrollTop + 'px';
         s.style.setProperty('--sr', (Math.random() * 28 - 14).toFixed(1) + 'deg');
-        $('#stampLayer').appendChild(s);
+        page.appendChild(s);
         if (!muted) thud();
-    });
+    }, true);
     function thud() {
         try {
             ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
